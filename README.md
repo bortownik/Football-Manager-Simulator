@@ -31,7 +31,7 @@ W PowerShellu, w katalogu głównym repozytorium, uruchom:
 .\build.bat
 ```
 
-Skrypt kompiluje wszystkie pliki `src\*.cpp` do `manager.exe`, a następnie uruchamia grę. Aby skompilować ręcznie:
+Skrypt kompiluje wszystkie pliki `src\*.cpp` do `manager.exe`, a następnie uruchamia grę. 
 
 ## Jak grać
 
