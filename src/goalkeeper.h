@@ -6,8 +6,8 @@
 class Goalkeeper : public Player {
  public:
   Goalkeeper();
-  Goalkeeper(const std::string& name, int age, int technique,
-             int physicality, int stamina, double market_value,
+  Goalkeeper(const std::string& name, int age, int skill,
+             int stamina, double market_value,
              int reflexes, int positioning);
 
   double attackScore() const override;

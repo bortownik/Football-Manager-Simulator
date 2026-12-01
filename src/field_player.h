@@ -7,8 +7,8 @@ class FieldPlayer : public Player {
  public:
   FieldPlayer();
   FieldPlayer(const std::string& name, int age, Position position,
-              int technique, int physicality, int stamina,
-              double market_value, int shooting, int tackling);
+              int skill, int stamina, double market_value, 
+              int shooting, int tackling);
 
   double attackScore() const override;
   double defenseScore() const override;

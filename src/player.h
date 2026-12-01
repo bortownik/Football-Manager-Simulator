@@ -10,8 +10,7 @@ class Player {
  public:
   Player();
   Player(const std::string& name, int age, Position position,
-         int technique, int physicality, int stamina,
-         double market_value);
+         int skill, int stamina, double market_value);
   virtual ~Player();
 
   virtual double attackScore() const = 0;
@@ -19,27 +18,18 @@ class Player {
   virtual double positionFit(Position slot) const = 0;
 
   double overall() const;
-  double conditionFactor() const;
-  double moraleFactor() const;
-  double skillFactor(double technique_weight,
-                     double physicality_weight) const;
 
   const std::string& name() const;
   int age() const;
   Position position() const;
-  int technique() const;
-  int physicality() const;
+  int skill() const;
   int stamina() const;
-  int morale() const;
-  int fitness() const;
   double marketValue() const;
   int goalsScored() const;
 
-  void setMorale(int morale);
-  void setFitness(int fitness);
+  void setStamina(int stamina);
   void setMarketValue(double market_value);
-  void adjustFitness(int delta);
-  void adjustMorale(int delta);
+  void adjustStamina(int delta);
   void addGoal();
 
   bool operator==(const Player& other) const;
@@ -53,11 +43,8 @@ class Player {
   std::string name_;
   int age_;
   Position position_;
-  int technique_;
-  int physicality_;
+  int skill_;
   int stamina_;
-  int morale_;
-  int fitness_;
   double market_value_;
   int goals_scored_;
 };
